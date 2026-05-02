@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pydantic
+pyyaml
+tqdm
+
+# Install RF-DETR using the official instructions:
+# https://github.com/roboflow/rf-detr
+

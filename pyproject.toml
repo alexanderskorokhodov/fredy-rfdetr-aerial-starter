@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fredy-rfdetr-aerial-starter"
+version = "0.1.0"
+description = "Practical aerial monitoring starter kit around RF-DETR by Roboflow."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "fredy-rfdetr-aerial-starter contributors" }
+]
+dependencies = [
+  "opencv-python",
+  "numpy",
+  "pydantic",
+  "pyyaml",
+  "tqdm"
+]
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/fredy-rfdetr-aerial-starter"
+RF-DETR = "https://github.com/roboflow/rf-detr"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

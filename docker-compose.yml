@@ -1,0 +1,9 @@
+services:
+  aerial-starter:
+    build: .
+    working_dir: /app
+    volumes:
+      - ./assets:/app/assets
+      - ./outputs:/app/outputs
+    command: python scripts/check_install.py
+

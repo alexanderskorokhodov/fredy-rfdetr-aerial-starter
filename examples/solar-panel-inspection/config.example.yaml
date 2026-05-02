@@ -1,0 +1,8 @@
+input_path: assets/solar_sample.mp4
+output_dir: outputs
+use_case: solar-panel-inspection
+confidence_threshold: 0.5
+enable_tracking: false
+save_json: true
+save_video: true
+

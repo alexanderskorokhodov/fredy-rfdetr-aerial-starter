@@ -1,0 +1,8 @@
+input_path: assets/football_sample.mp4
+output_dir: outputs
+use_case: football-tracking
+confidence_threshold: 0.5
+enable_tracking: true
+save_json: true
+save_video: true
+

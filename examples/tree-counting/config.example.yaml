@@ -1,0 +1,8 @@
+input_path: assets/tree_sample.mp4
+output_dir: outputs
+use_case: tree-counting
+confidence_threshold: 0.5
+enable_tracking: true
+save_json: true
+save_video: true
+
