@@ -6,4 +6,5 @@ outputs/*
 !outputs/.gitkeep
 assets/*
 !assets/.gitkeep
-
+!assets/demo-placeholders/
+!assets/demo-placeholders/README.md

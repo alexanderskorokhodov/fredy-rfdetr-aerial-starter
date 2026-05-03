@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Before and after detection placeholder</title>
+  <desc id="desc">Split placeholder visual showing raw aerial footage and annotated output.</desc>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --panel: #ffffff;
+      --soft: #eef2f7;
+      --text: #111827;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --blue: #2563eb;
+      --green: #059669;
+      --amber: #d97706;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --panel: #111827;
+        --soft: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --line: #334155;
+        --blue: #60a5fa;
+        --green: #34d399;
+        --amber: #fbbf24;
+      }
+    }
+    text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .panel { fill: var(--panel); stroke: var(--line); stroke-width: 1.8; }
+    .tile { fill: var(--soft); stroke: var(--line); stroke-width: 1.4; }
+    .heading { fill: var(--text); font-size: 28px; font-weight: 850; }
+    .label { fill: var(--text); font-size: 19px; font-weight: 750; }
+    .body { fill: var(--muted); font-size: 18px; font-weight: 550; }
+    .box { fill: none; stroke: var(--green); stroke-width: 3; }
+    .track { fill: none; stroke: var(--amber); stroke-width: 3; stroke-dasharray: 8 8; }
+  </style>
+  <rect width="1100" height="560" fill="var(--bg)" />
+
+  <g transform="translate(60 60)">
+    <rect class="panel" width="465" height="400" rx="18" />
+    <text class="heading" x="232.5" y="52" text-anchor="middle">Raw aerial footage</text>
+    <rect class="tile" x="45" y="92" width="375" height="245" rx="14" />
+    <path d="M75 285 L150 206 L222 246 L310 150 L390 285 Z" fill="var(--line)" opacity="0.55" />
+    <circle cx="152" cy="155" r="26" fill="var(--amber)" opacity="0.45" />
+    <path d="M85 116 H380 M85 156 H380 M85 196 H380 M85 236 H380" stroke="var(--line)" stroke-width="1.2" opacity="0.8" />
+    <text class="body" x="232.5" y="372" text-anchor="middle">unstructured image or video frame</text>
+  </g>
+
+  <g transform="translate(575 60)">
+    <rect class="panel" width="465" height="400" rx="18" />
+    <text class="heading" x="232.5" y="52" text-anchor="middle">Annotated output placeholder</text>
+    <rect class="tile" x="45" y="92" width="375" height="245" rx="14" />
+    <path d="M75 285 L150 206 L222 246 L310 150 L390 285 Z" fill="var(--line)" opacity="0.55" />
+    <circle cx="152" cy="155" r="26" fill="var(--amber)" opacity="0.45" />
+    <rect class="box" x="115" y="134" width="82" height="52" rx="4" />
+    <rect class="box" x="288" y="138" width="76" height="58" rx="4" />
+    <path class="track" d="M156 206 C196 230 238 230 320 205" />
+    <text class="label" x="124" y="126">ID 001</text>
+    <text class="label" x="292" y="130">ID 002</text>
+    <text class="body" x="60" y="370">Detected objects</text>
+    <text class="body" x="215" y="370">IDs</text>
+    <text class="body" x="270" y="370">Counters</text>
+    <text class="body" x="365" y="370">Trajectories</text>
+  </g>
+
+  <text class="body" x="550" y="520" text-anchor="middle">Placeholder visual. Real demo assets can be added later.</text>
+</svg>
+

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+  <title id="title">Aerial detection pipeline</title>
+  <desc id="desc">Pipeline from aerial footage through RF-DETR adapter to annotated output and JSON report.</desc>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --panel: #ffffff;
+      --text: #111827;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --accent: #2563eb;
+      --green: #059669;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --panel: #111827;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --line: #334155;
+        --accent: #60a5fa;
+        --green: #34d399;
+      }
+    }
+    text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .box { fill: var(--panel); stroke: var(--line); stroke-width: 2; }
+    .box-main { fill: var(--panel); stroke: var(--accent); stroke-width: 3; }
+    .label { fill: var(--text); font-size: 25px; font-weight: 750; }
+    .note { fill: var(--muted); font-size: 21px; font-weight: 500; }
+    .arrow { stroke: var(--green); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  </style>
+  <rect width="1100" height="720" fill="var(--bg)" />
+
+  <g transform="translate(250 42)">
+    <rect class="box" x="0" y="0" width="600" height="70" rx="14" />
+    <text class="label" x="300" y="45" text-anchor="middle">Drone / CCTV / Aerial Footage</text>
+  </g>
+  <path class="arrow" d="M550 126 V172" />
+  <path class="arrow" d="M538 160 L550 174 L562 160" />
+
+  <g transform="translate(250 180)">
+    <rect class="box-main" x="0" y="0" width="600" height="70" rx="14" />
+    <text class="label" x="300" y="45" text-anchor="middle">RF-DETR Adapter</text>
+  </g>
+  <path class="arrow" d="M550 264 V310" />
+  <path class="arrow" d="M538 298 L550 312 L562 298" />
+
+  <g transform="translate(250 318)">
+    <rect class="box" x="0" y="0" width="600" height="70" rx="14" />
+    <text class="label" x="300" y="45" text-anchor="middle">Object Detections</text>
+  </g>
+  <path class="arrow" d="M550 402 V448" />
+  <path class="arrow" d="M538 436 L550 450 L562 436" />
+
+  <g transform="translate(250 456)">
+    <rect class="box" x="0" y="0" width="600" height="70" rx="14" />
+    <text class="label" x="300" y="45" text-anchor="middle">Optional Tracker</text>
+  </g>
+  <path class="arrow" d="M550 540 V586" />
+  <path class="arrow" d="M538 574 L550 588 L562 574" />
+
+  <g transform="translate(120 594)">
+    <rect class="box" x="0" y="0" width="380" height="70" rx="14" />
+    <text class="label" x="190" y="45" text-anchor="middle">Labels + IDs + Counters</text>
+  </g>
+  <g transform="translate(600 594)">
+    <rect class="box" x="0" y="0" width="380" height="70" rx="14" />
+    <text class="label" x="190" y="45" text-anchor="middle">Annotated Output + JSON Report</text>
+  </g>
+  <path class="arrow" d="M550 626 H592" />
+  <path class="arrow" d="M580 614 L594 626 L580 638" />
+
+  <text class="note" x="550" y="700" text-anchor="middle">Detection is the model output. Monitoring starts when detections become structured events.</text>
+</svg>
+

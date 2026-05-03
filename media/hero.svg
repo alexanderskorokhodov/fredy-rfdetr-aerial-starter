@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">RF-DETR Aerial Detection Starter Kit</title>
+  <desc id="desc">Hero banner for a practical starter kit around RF-DETR by Roboflow.</desc>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --panel: #ffffff;
+      --panel-soft: #eef2f7;
+      --text: #111827;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --accent: #2563eb;
+      --accent-2: #059669;
+      --accent-3: #f59e0b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --panel: #111827;
+        --panel-soft: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --line: #334155;
+        --accent: #60a5fa;
+        --accent-2: #34d399;
+        --accent-3: #fbbf24;
+      }
+    }
+    text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .title { fill: var(--text); font-size: 56px; font-weight: 800; letter-spacing: 0; }
+    .subtitle { fill: var(--muted); font-size: 26px; font-weight: 500; }
+    .small { fill: var(--muted); font-size: 18px; font-weight: 500; }
+    .chip { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+    .chip-text { fill: var(--text); font-size: 18px; font-weight: 650; }
+    .step { fill: var(--panel); stroke: var(--line); stroke-width: 2; }
+    .step-text { fill: var(--text); font-size: 24px; font-weight: 800; }
+    .footer { fill: var(--muted); font-size: 18px; font-weight: 550; }
+  </style>
+  <rect width="1200" height="600" rx="0" fill="var(--bg)" />
+  <rect x="40" y="40" width="1120" height="520" rx="28" fill="var(--panel-soft)" stroke="var(--line)" stroke-width="1.5" />
+
+  <g opacity="0.8">
+    <path d="M86 132 L246 92 L406 134 L566 88 L726 128 L886 84 L1048 124" fill="none" stroke="var(--line)" stroke-width="2" />
+    <path d="M86 472 L246 430 L406 470 L566 424 L726 466 L886 418 L1048 458" fill="none" stroke="var(--line)" stroke-width="2" />
+  </g>
+
+  <text x="600" y="150" text-anchor="middle" class="title">RF-DETR Aerial Detection Starter Kit</text>
+  <text x="600" y="198" text-anchor="middle" class="subtitle">Turn aerial footage into monitoring workflows</text>
+
+  <g transform="translate(198 258)">
+    <rect class="step" x="0" y="0" width="160" height="74" rx="14" />
+    <text class="step-text" x="80" y="46" text-anchor="middle">Detect</text>
+    <path d="M172 37 H238" stroke="var(--accent)" stroke-width="4" stroke-linecap="round" />
+    <path d="M230 25 L246 37 L230 49" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect class="step" x="258" y="0" width="160" height="74" rx="14" />
+    <text class="step-text" x="338" y="46" text-anchor="middle">Track</text>
+    <path d="M430 37 H496" stroke="var(--accent-2)" stroke-width="4" stroke-linecap="round" />
+    <path d="M488 25 L504 37 L488 49" fill="none" stroke="var(--accent-2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect class="step" x="516" y="0" width="160" height="74" rx="14" />
+    <text class="step-text" x="596" y="46" text-anchor="middle">Count</text>
+    <path d="M688 37 H754" stroke="var(--accent-3)" stroke-width="4" stroke-linecap="round" />
+    <path d="M746 25 L762 37 L746 49" fill="none" stroke="var(--accent-3)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect class="step" x="774" y="0" width="160" height="74" rx="14" />
+    <text class="step-text" x="854" y="46" text-anchor="middle">Report</text>
+  </g>
+
+  <g transform="translate(130 388)">
+    <rect class="chip" x="0" y="0" width="143" height="44" rx="22" />
+    <text class="chip-text" x="71.5" y="28" text-anchor="middle">Solar Farms</text>
+    <rect class="chip" x="158" y="0" width="100" height="44" rx="22" />
+    <text class="chip-text" x="208" y="28" text-anchor="middle">Traffic</text>
+    <rect class="chip" x="273" y="0" width="138" height="44" rx="22" />
+    <text class="chip-text" x="342" y="28" text-anchor="middle">Warehouses</text>
+    <rect class="chip" x="426" y="0" width="98" height="44" rx="22" />
+    <text class="chip-text" x="475" y="28" text-anchor="middle">Forests</text>
+    <rect class="chip" x="539" y="0" width="86" height="44" rx="22" />
+    <text class="chip-text" x="582" y="28" text-anchor="middle">Sports</text>
+    <rect class="chip" x="640" y="0" width="168" height="44" rx="22" />
+    <text class="chip-text" x="724" y="28" text-anchor="middle">Infrastructure</text>
+  </g>
+
+  <text x="600" y="515" text-anchor="middle" class="footer">Based on RF-DETR by Roboflow · Practical starter kit, not official repo</text>
+</svg>
+

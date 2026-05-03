@@ -1,5 +1,9 @@
 # RF-DETR Aerial Detection Starter Kit
 
+<p align="center">
+  <img src="./media/hero.svg" alt="RF-DETR Aerial Detection Starter Kit" />
+</p>
+
 A practical starter kit for turning RF-DETR into aerial monitoring workflows: trees, traffic, sports, solar panels, warehouses, and infrastructure inspection.
 
 > This is not the official RF-DETR repository.  
@@ -21,13 +25,21 @@ It helps you:
 - export JSON reports
 - understand business use cases for aerial monitoring
 
+## Visual overview
+
+<p align="center">
+  <img src="./media/pipeline.svg" alt="Aerial detection pipeline" />
+</p>
+
+RF-DETR detects objects. This starter kit shows how to wrap those detections into a practical monitoring workflow: tracking, counting, reporting, and use-case specific outputs.
+
 ## What this is not
 
 - Not the official RF-DETR repo
 - Not a new model
 - Not a replacement for Roboflow's repo
 - Not legal advice
-- Not production-ready inspection software out of the box
+- Not operational inspection software out of the box
 - Not a guarantee that every RF-DETR model/weight is free for every commercial scenario
 
 ## Installation
@@ -83,6 +95,10 @@ If `assets/sample.mp4` does not exist, the script prints a friendly message and 
 | Warehouse inspection | aerial/indoor footage | object counts | inventory/yard monitoring |
 | Power line inspection | drone footage | poles/cables/components | infrastructure review |
 
+<p align="center">
+  <img src="./media/use-cases-grid.svg" alt="Aerial monitoring use cases" />
+</p>
+
 ## Pipeline architecture
 
 ```text
@@ -130,6 +146,26 @@ The included tracker is intentionally simple and is not production tracking. Use
 }
 ```
 
+<p align="center">
+  <img src="./media/sample-report.svg" alt="Example aerial monitoring report" />
+</p>
+
+## From demo to workflow
+
+<p align="center">
+  <img src="./media/business-workflows.svg" alt="From raw footage to business decision" />
+</p>
+
+The goal is not only to detect objects in footage. The goal is to turn footage into structured data that can support inspection, monitoring, reporting, and decision-making workflows.
+
+## Demo visuals
+
+<p align="center">
+  <img src="./media/before-after-placeholder.svg" alt="Before and after detection placeholder" />
+</p>
+
+These visuals are placeholders to explain the intended workflow. Add your own videos/images into assets/ to generate real annotated outputs.
+
 ## License Notes
 
 This repository is a starter kit around RF-DETR.
@@ -158,4 +194,3 @@ This project is not affiliated with Roboflow.
 - Add CSV/JSON export improvements
 - Add drone inspection templates
 - Add benchmark examples
-
